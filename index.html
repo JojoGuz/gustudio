@@ -72,19 +72,24 @@
     }
 
     /* Archive link */
-    .archive-link {
+      .archive-link {
       display: block;
       text-align: center;
-      margin: 0 0 60px;
+      margin: 0 0 6px;
       font-size: 13px;
       color: #888;
       text-decoration: none;
       transition: color 0.2s ease;
     }
 
-    .archive-link:hover {
-      color: #222;
+    .archive-link:last-of-type {
+     margin-bottom: 50px;
     }
+
+    .archive-link:hover {
+     color: #222;
+    }
+
   </style>
 </head>
 <body>
@@ -160,10 +165,20 @@
       </div>
     </div>
 
+     <!-- 分隔线 -->
+    <div class="divider"></div>
+
     <!-- Archive -->
     <a class="archive-link" href="/2026/">
       Archive / 2026
     </a>
+
+    <a class="archive-link" href="/2025/">
+     Archive / 2025
+    </a>
+
+     <!-- 分隔线 -->
+    <div class="divider"></div>
 
     <footer>
       © 2026 Gustudio
